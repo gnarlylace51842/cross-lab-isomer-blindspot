@@ -1,0 +1,34 @@
+# ---- Large raw / regenerable data (exceed GitHub's 100 MB limit) ----
+# Re-download with:  python src/download_data.py
+data/*.msp
+data/*.zip
+# Regenerate with:  python src/extract_peaks.py
+results/peaks.pkl
+
+# ---- Manuscript production & private working material (NEVER publish) ----
+# These embed the full unpublished manuscript text, the peer-review
+# correspondence, and internal drafting notes. They are not needed to
+# reproduce any scientific result in this repository.
+paper/
+src/build_paper.py
+src/build_response.py
+writeup/
+
+# ---- Python env / caches ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# ---- Scratch ----
+scratch/
+tmp/

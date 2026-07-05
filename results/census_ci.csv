@@ -1,0 +1,4 @@
+scope,pairs,same_lab,same_lab_ci,cross_lab,cross_lab_ci
+all clean pairs,3245,5.6,"[4.9, 6.3]",14.9,"[13.8, 16.1]"
+≥ 1 drug,556,5.6,"[3.7, 7.7]",15.9,"[12.9, 19.1]"
+both drugs,98,2.6,"[0.9, 4.8]",13.5,"[7.6, 20.9]"

@@ -1,0 +1,7 @@
+label,records,compounds,formulae,replicate_compounds,replicate_pairs,isomer_pairs,analyzable_pairs
+phenethylamine,4262,230,194,37,364,40,3
+synthetic_cannabinoid,114,19,15,2,7,4,0
+cathinone,109,7,6,2,10,0,0
+fentanyl,43,5,5,0,0,0,0
+ALL 4 chemotypes combined,4528,261,219,41,381,45,3
+BROAD baseline (every MS2 compound),160712,11576,7190,1287,8144,6226,379
